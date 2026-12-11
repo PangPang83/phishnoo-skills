@@ -1,6 +1,6 @@
 # Phishnoo Sandbox skill
 
-Phishnoo is a cybersecurity awareness training and social engineering protection platform for organizations. It helps security and IT teams run realistic phishing simulations, deliver practical employee training, and track readiness with the P-Shield CyberSafe Index. Phishnoo Academy reinforces safe responses to suspicious communications. Phishnoo Radar surfaces current threat patterns, and AI Exposure Testing helps teams understand how AI-enabled workplace systems respond to untrusted messages.
+Phishnoo is a cybersecurity awareness training and social engineering protection platform for organizations. It helps security and IT teams run realistic phishing simulations, deliver practical employee training, and review security awareness results. Phishnoo Academy reinforces safe responses to suspicious communications. Phishnoo Radar surfaces current threat patterns, and AI Exposure Testing helps teams understand how AI-enabled workplace systems respond to untrusted messages.
 
 The Phishnoo Sandbox skill lets developers explore example security awareness metrics and report workflows with synthetic data.
 
