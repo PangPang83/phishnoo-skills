@@ -19,7 +19,7 @@ metadata:
 
 [Phishnoo](https://phishnoo.com) is a cybersecurity awareness and social engineering defense platform for organizations. It combines realistic phishing simulations, short security training modules, and employee threat reporting. Employees practice spotting and reporting suspicious messages, while security teams track progress and see where more training is needed.
 
-Phishnoo Academy helps employees build practical cybersecurity skills they can use at work. Phishnoo Radar turns user reports into a resource on emerging threats, and the P-Shield™ CyberSafe Index helps organizations measure workforce security awareness over time. Phishnoo also offers AI Exposure Testing to help teams understand how AI-enabled workplace systems respond to untrusted communications.
+Phishnoo Academy helps employees build practical cybersecurity skills they can use at work. Phishnoo Radar turns user reports into a resource on emerging threats. Phishnoo also offers AI Exposure Testing to help teams understand how AI-enabled workplace systems respond to untrusted communications.
 
 ## Phishnoo Sandbox
 
